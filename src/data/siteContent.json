@@ -349,6 +349,13 @@
                 "bio": "Brings expertise in avian microbiology, supporting disease prevention and health management for rescued birds."
             },
             {
+                "name": "Dr. VK Pal",
+                "role": "Avian Paracetology Consultant",
+                "designation": "Assistant Professor (SS), Department of Veterinary Paracetology, College of Veterinary science AND University Ayodhya (UP)",
+                "image": "/photos/team/Dr-VK-Pal.jpg.jpeg",
+                "bio": "Brings expertise in avian paracetology, supporting disease prevention and health management for rescued birds."
+            },
+            {
                 "name": "Dr. Rajesh Kumar",
                 "role": "Associate Avian Reproductive & Breeding Consultant",
                 "designation": "Assistant Professor, Department of Veterinary Gynaecology and Obstetrics, CVSc&AH, ANDUAT, Kumarganj, Ayodhya (UP)",
@@ -618,6 +625,7 @@
         "subtitle": "Every Contribution Saves a Wing",
         "description": "Your donation directly supports bird rescue, veterinary care, rehabilitation, and the feeding stations we maintain across India. Even a small contribution helps us feed, heal, and protect more birds every day.",
         "image": "/photos/logo.jpg",
+        "qrCode": "/photos/bird_vet_QR_CODE.jpeg",
         "bank": {
             "accountName": "THE BIRDS VET TRUST OF INDIA",
             "bankName": "INDUSIND BANK",
