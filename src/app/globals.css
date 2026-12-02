@@ -4,6 +4,7 @@
 
 /* Custom CSS Variables */
 :root {
+  --font-cormorant: 'Cormorant Garamond', Georgia, serif;
   --forest-deep: #1a4d2e;
   --forest-primary: #2d6a4f;
   --leaf-green: #52b788;
