@@ -27,7 +27,7 @@
         },
         "secondaryCta": {
             "text": "Be a part of this journey",
-            "href": "#contact"
+            "href": "https://forms.gle/hJh2ZpXa2ZKfjiyBA"
         },
         "stats": [
             { "number": "600+", "label": "Birds Rescued" },
@@ -63,7 +63,7 @@
             {
                 "year": "2020",
                 "title": "The Beginning",
-                "description": "The_Birds_Vet Trust of India was founded when a group of passionate bird lovers came together to rescue an injured Himalayan Bulbul. That one act of kindness gave birth to a mission to protect all the birds.",
+                "description": "Our founder, Dr. B.K. Verma, found an injured Himalayan Bulbul in Srinagar Garhwal, Uttarakhand. He rescued her and nursed her back to health — that one act of compassion for a single bird became the seed from which The_Birds_Vet Trust of India grew.",
                 "stat": { "number": "4", "label": "Founding Members", "source": "foundingMembers" },
                 "image": "/photos/Picsart_25-05-05_05-21-47-252.jpeg",
                 "portrait": false
@@ -371,7 +371,7 @@
                 "name": "Dr. Kunwar Dhananjay Singh",
                 "role": "Avian Production Consultant",
                 "designation": "Assistant Professor, Department of Livestock Farm Complex, CVSc&AH, Acharya Narendra Deva University of Agriculture and Technology, Kumarganj, Ayodhya (UP) 224229",
-                "image": "/photos/team/jananjay.jpg",
+                "image": "/photos/team/kd_sir.jpeg",
                 "bio": "Contributes specialized knowledge in avian production and farm complex management, guiding sustainable practices for bird welfare."
             },{
                 "name": "Dr. Ram Kumar Singh",
@@ -410,7 +410,7 @@
             {
                 "name": "Dr. Rajneesh Kumar Verma",
                 "role": "Avian Welfare Cordinator",
-                "image": "/photos/rajneesh.jpeg",
+                "image": "/photos/Rajneesh.jpeg",
                 "bio": "He is committed to the protection of avian life, actively contributing to initiatives that promote awareness and sustainable practices for bird conservation.."
             },
             {

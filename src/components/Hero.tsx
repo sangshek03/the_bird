@@ -192,6 +192,8 @@ export default function Hero() {
                         </button>
                         <a
                             href={hero.secondaryCta.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="btn btn-outline-white text-base px-8 py-4"
                         >
                             <svg
