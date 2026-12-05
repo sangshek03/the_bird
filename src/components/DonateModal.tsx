@@ -41,6 +41,10 @@ export default function DonateModal() {
 
   if (!open) return null
 
+  const upiLink = donate.upiId
+    ? `upi://pay?pa=${encodeURIComponent(donate.upiId)}&pn=${encodeURIComponent(donate.bank.accountName)}&cu=INR`
+    : null
+
   const rows: { label: string; value: string }[] = [
     { label: 'Account Name', value: donate.bank.accountName },
     { label: 'Bank Name', value: donate.bank.bankName },
@@ -113,6 +117,14 @@ export default function DonateModal() {
                     className="w-full h-full object-contain"
                   />
                 </div>
+                {upiLink && (
+                  <a
+                    href={upiLink}
+                    className="md:hidden btn btn-primary w-full justify-center text-sm py-3"
+                  >
+                    Pay via UPI App
+                  </a>
+                )}
               </div>
             )}
 

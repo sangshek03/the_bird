@@ -30,8 +30,8 @@
             "href": "#contact"
         },
         "stats": [
-            { "number": "513+", "label": "Birds Rescued" },
-            { "number": "17+", "label": "Feeding Stations", "source": "feedingStations" },
+            { "number": "600+", "label": "Birds Rescued" },
+            { "number": "20+", "label": "Feeding Stations", "source": "feedingStations" },
             { "number": "20+", "label": "Volunteers" }
         ],
         "video": "/videos/VID-20241214-WA0002.mp4"
@@ -80,7 +80,7 @@
                 "year": "2024",
                 "title": "Community Outreach",
                 "description": "We are taking a small initiative to provide food and water for all flying birds. Bird feeding stations are being set up in parks, open grounds, schools, and community spaces. Through awareness programs in schools and colleges, we are connecting the new generation with nature. This is not just about feeding birds, it is our responsibility toward all flying life.",
-                "stat": { "number": "17+", "label": "Feeding Stations", "source": "feedingStations" },
+                "stat": { "number": "20+", "label": "Feeding Stations", "source": "feedingStations" },
                 "image": "/photos/WhatsApp-Image-2026-01-28-at-11.58.11-AM.jpeg",
                 "portrait": true
             },
@@ -88,7 +88,7 @@
                 "year": "2025",
                 "title": "Growing Impact",
                 "description": "Expanded our reach with more volunteers, more rescues, and a stronger community. Our dedication continues to grow as we help more birds every day.",
-                "stat": { "number": "513+", "label": "Total Birds Rescued" },
+                "stat": { "number": "600+", "label": "Total Birds Rescued" },
                 "image": "/photos/WhatsApp-Image-2026-01-28-at-12.19.01-PM.jpeg",
                 "portrait": false
             },
@@ -142,7 +142,7 @@
         "title": "Making a Difference",
         "description": "Every rescue, every treatment, every release — together we're creating a better world for birds.",
         "stats": [
-            { "number": "513+", "label": "Birds Rescued", "icon": "bird" },
+            { "number": "600+", "label": "Birds Rescued", "icon": "bird" },
             { "number": "20+", "label": "Feeding Stations", "icon": "station", "source": "feedingStations" },
             {
                 "number": "20+",
@@ -200,18 +200,21 @@
         "title": "Gallery",
         "description": "A glimpse into our rescue operations, rehabilitation center, and the beautiful birds we've helped.",
         "photos": [
+            "photos/new_photos/er1.jpeg",
+            "photos/new_photos/2.jpeg",
+            "photos/new_photos/3.jpeg",
+            "photos/new_photos/4.jpeg",
+            "photos/new_photos/5.jpeg",
+            "photos/new_photos/6.jpeg",
+            "photos/new_photos/7.jpeg",
+            "photos/new_photos/9.jpeg",
             "/photos/_storage_emulated_0_Pictures_Picsart_Picsart_26-05-05_10-08-35-503.jpg",
             "/photos/bird-rescue.png",
             "photos/rehab.jpg",
             "photos/vet-care.png",
-            "photos/Picsart_26-05-05_10-09-47-168.png",
             "photos/Picsart_26-05-05_10-11-59-746.png",
-            "/photos/Picsart_22-11-05_08-18-18-148.jpg",
             "/photos/Picsart_22-11-09_19-43-47-466.jpg",
             "/photos/Picsart_24-10-13_09-52-41-550.jpg",
-            "/photos/Picsart_24-10-31_15-46-46-807.jpg",
-            "/photos/Picsart_24-11-01_10-00-18-735.jpg",
-            "/photos/Picsart_24-11-09_12-24-52-790.jpg",
             "/photos/Picsart_24-11-09_23-42-18-998.jpg",
             "/photos/Picsart_24-11-10_00-52-39-957.jpg",
             "/photos/Picsart_24-11-10_00-56-35-007.jpg",
@@ -219,41 +222,22 @@
             "/photos/Picsart_24-11-10_01-07-46-120.jpg",
             "/photos/Picsart_24-11-10_01-10-06-482.jpg",
             "/photos/Picsart_24-11-10_01-11-35-904.jpg",
-            "/photos/Picsart_24-11-10_01-32-35-855.jpg",
-            "/photos/Picsart_24-11-10_01-35-31-367.jpg",
-            "/photos/Picsart_24-11-10_01-39-14-956.jpg",
-            "/photos/Picsart_24-11-10_10-05-23-542.jpg",
-            "/photos/Picsart_24-11-10_10-33-34-269.jpg",
-            "/photos/Picsart_24-11-10_10-41-25-630.jpg",
-            "/photos/Picsart_24-11-10_10-44-28-554.jpg",
-            "/photos/Picsart_24-11-13_12-52-01-903.jpg",
-            "/photos/Picsart_24-11-13_19-11-48-075.jpg",
-            "/photos/Picsart_24-11-22_10-27-06-238.jpg",
-            "/photos/Picsart_24-11-22_11-13-23-249.jpg",
-            "/photos/Picsart_24-11-22_18-45-59-289.jpg",
-            "/photos/Picsart_24-11-22_19-13-38-956.jpg",
-            "/photos/Picsart_24-12-17_09-35-19-371.jpg",
-            "/photos/Picsart_24-12-23_20-37-19-190.jpg",
-            "/photos/Picsart_25-01-09_22-11-11-676.jpg",
             "/photos/Picsart_25-01-18_16-21-10-492.jpg",
             "/photos/Picsart_25-01-18_18-20-58-995.jpg",
             "/photos/Picsart_25-02-25_16-57-48-335.jpg",
             "/photos/Picsart_25-03-06_21-02-27-550.jpg",
             "/photos/Picsart_25-03-07_15-33-34-525.jpg",
-            "/photos/Picsart_25-04-13_08-54-06-641.jpg",
-            "/photos/Picsart_25-05-04_12-37-53-352.jpg",
-            "/photos/Picsart_25-05-05_05-21-47-252.jpg",
-            "/photos/Picsart_25-05-06_04-50-24-427.jpg",
-            "/photos/Picsart_25-05-06_19-26-54-860.jpg",
-            "/photos/Picsart_25-08-21_21-07-40-856.png",
-            "/photos/Picsart_25-11-07_12-06-16-470.jpg",
-            "/photos/Picsart_25-11-18_09-58-29-909.png",
-            "/photos/Picsart_25-12-04_18-24-10-259.jpg",
-            "/photos/Picsart_26-01-03_08-06-52-167.png",
-            "/photos/Picsart_26-01-08_16-15-55-947.png",
-            "/photos/Picsart_26-01-08_16-27-02-106.jpg"
+            "/photos/Picsart_25-04-13_08-54-06-641.jpg"
         ],
         "videos": [
+            {
+                "src": "/videos/rec1.mp4",
+                "caption": "1st Rescue by Trust"
+            },
+            {
+                "src": "/videos/kakori_vedio.mp4",
+                "caption": "Feeding Station - Kakori"
+            },
             {
                 "src": "/videos/VID-20250324-WA0000.mp4",
                 "caption": "Release into Wild"
@@ -443,6 +427,16 @@
         "description": "We establish and maintain bird feeding stations across the country, ensuring a reliable supply of food and water for birds in need.",
         "stations": [
             {
+                "name": "Feeding Station - Buddha Temple",
+                "caretaker": "Buddha Temple",
+                "location": "Buddha Temple, Pithoragarh, Uttarakhand",
+                "lat": 29.574479,
+                "lng": 80.1903475,
+                "image": "/photos/feeding-station-5.jpeg",
+                "portrait": false,
+                "description": "A peaceful feeding station located near the Buddha Temple in Pithoragarh, providing food and water for birds visiting the sacred grounds."
+            },
+            {
                 "name": "Feeding Station - Rikhtal",
                 "caretaker": "Kaushalya Devi w/o Ramesh Chandra",
                 "location": "Rikhtal, Jakhpant, Pithoragarh, Uttarakhand",
@@ -481,16 +475,6 @@
                 "image": "/photos/feeding-station-4.jpeg",
                 "portrait": false,
                 "description": "Maintained by Suresh Ram in the Garhgaon area, this feeding station provides essential nourishment for birds in the Saurlekh region."
-            },
-            {
-                "name": "Feeding Station - Buddha Temple",
-                "caretaker": "",
-                "location": "Buddha Temple, Pithoragarh, Uttarakhand",
-                "lat": 29.574479,
-                "lng": 80.1903475,
-                "image": "/photos/feeding-station-5.jpeg",
-                "portrait": false,
-                "description": "A peaceful feeding station located near the Buddha Temple in Pithoragarh, providing food and water for birds visiting the sacred grounds."
             },
             {
                 "name": "Feeding Station - Sirkuch",
@@ -630,6 +614,7 @@
         "description": "Your donation directly supports bird rescue, veterinary care, rehabilitation, and the feeding stations we maintain across India. Even a small contribution helps us feed, heal, and protect more birds every day.",
         "image": "/photos/logo.jpg",
         "qrCode": "/photos/bird_vet_QR_CODE.jpeg",
+        "upiId": "pos.5394343@indus",
         "bank": {
             "accountName": "THE BIRDS VET TRUST OF INDIA",
             "bankName": "INDUSIND BANK",
