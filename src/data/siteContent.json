@@ -301,9 +301,9 @@
     },
     "team": {
         "founder": {
-            "name": "Dr. Beerendra Kumar Verma",
+            "name": "Dr. B.K. Verma",
             "role": "Founder & President",
-            "image": "/photos/dr-beerendra-kumar-verma.png",
+            "image": "/photos/ceo.jpeg",
             "bio": "The visionary behind The_Birds_Vet Trust of India. A passionate advocate for avian health and welfare, he is dedicated to improving the lives of birds through compassionate care, awareness, and scientific guidance. His vision and commitment have been instrumental in building a platform that promotes responsible bird care and conservation across India."
         },
         "foundingMembers": [
@@ -342,6 +342,13 @@
                 "bio": "Specializes in avian health and toxicology, providing critical guidance on bird treatment and environmental safety."
             },
             {
+                "name": "Dr. Sandeep Singh Kashyap",
+                "role": "Associate Avian Production Consultant",
+                "designation": "Associate Professor, Department of Livestock Production Management, CVSc&AH, Acharya Narendra Deva University of Agriculture and Technology, Kumarganj, Ayodhya (UP) 224229",
+                "image": "/photos/team/kashyap.jpg",
+                "bio": "Brings expertise in livestock and avian production management, supporting the trust's efforts in scientific bird care and conservation."
+            },
+            {
                 "name": "Dr. RP Diwakar",
                 "role": "Avian Microbiology Consultant",
                 "designation": "Assistant Professor, Department of Veterinary Microbiology, CVSc&AH, ANDUAT, Kumarganj, Ayodhya (UP)",
@@ -377,25 +384,17 @@
                 "bio": "A senior scientist at ICAR-IVRI Bareilly, contributing expertise in avian reproductive science and breeding to support the trust's conservation efforts."
             },
             {
-                "name": "Dr. Ram Kumar Singh",
-                "role": "Associate Avian Nutrition Consultant",
-                "designation": "Assistant Professor, Department of Livestock Farm Complex Animal Nutrition, COVAS, SVPUAT, Meerut (UP) 250110",
-                "image": "/photos/team/Dr-Ram-kumar-Singh.jpg",
-                "bio": "Specializes in avian nutrition, providing guidance on proper dietary care for rescued and rehabilitated birds."
-            },
-            {
-                "name": "Dr. Sandeep Singh Kashyap",
-                "role": "Associate Avian Production Consultant",
-                "designation": "Associate Professor, Department of Livestock Production Management, CVSc&AH, Acharya Narendra Deva University of Agriculture and Technology, Kumarganj, Ayodhya (UP) 224229",
-                "image": "/photos/team/kashyap.jpg",
-                "bio": "Brings expertise in livestock and avian production management, supporting the trust's efforts in scientific bird care and conservation."
-            },
-            {
                 "name": "Dr. Kunwar Dhananjay Singh",
                 "role": "Avian Production Consultant",
                 "designation": "Assistant Professor, Department of Livestock Farm Complex, CVSc&AH, Acharya Narendra Deva University of Agriculture and Technology, Kumarganj, Ayodhya (UP) 224229",
                 "image": "/photos/team/jananjay.jpg",
                 "bio": "Contributes specialized knowledge in avian production and farm complex management, guiding sustainable practices for bird welfare."
+            },{
+                "name": "Dr. Ram Kumar Singh",
+                "role": "Associate Avian Nutrition Consultant",
+                "designation": "Assistant Professor, Department of Livestock Farm Complex Animal Nutrition, COVAS, SVPUAT, Meerut (UP) 250110",
+                "image": "/photos/team/Dr-Ram-kumar-Singh.jpg",
+                "bio": "Specializes in avian nutrition, providing guidance on proper dietary care for rescued and rehabilitated birds."
             }
         ],
         "teamMembers": [
@@ -418,28 +417,23 @@
                 "bio": "A veterinary physician and surgeon running Sachin Vets Dog & Cat Clinic in Bareilly, he brings valuable clinical expertise to the trust's bird rescue and rehabilitation efforts."
             },
             {
-                "name": "Vandana Verma",
-                "role": "Trustee / Bird Energy Conservation Coordinator",
-                "image": "/photos/team/Vandana-Verma.jpg",
-                "bio": "She is committed to the welfare and protection of avian life, actively contributing to initiatives that promote awareness and sustainable practices for bird conservation. Alongside her environmental work, she serves as an Assistant Teacher at an Upper Primary School, shaping young minds with care and knowledge."
-            },
-            {
+            
                 "name": "Mr. Abhilash Verma",
                 "role": "Bird Care Coordinator",
                 "image": "/photos/abhilash.jpeg",
                 "bio": "He is a committed Bird Care Coordinator dedicated to the welfare and protection of birds. He actively manages rescue, care, and rehabilitation efforts with responsibility and compassion. His hands-on approach ensures that injured and distressed birds receive proper attention and support."
             },
             {
-                "name": "Shweta Verma",
-                "role": "Aquatic Avian Welfare Coordinator",
-                "image": "/photos/team/Shweta.jpg",
-                "bio": "She is a dedicated and compassionate individual committed to making a positive impact. She brings enthusiasm and sincerity to her work, consistently striving for excellence. With a caring nature, she supports initiatives that contribute to community well-being."
+                "name": "Dr. Rajneesh Kumar Verma",
+                "role": "Avian Welfare Cordinator",
+                "image": "/photos/rajneesh.jpeg",
+                "bio": "He is committed to the protection of avian life, actively contributing to initiatives that promote awareness and sustainable practices for bird conservation.."
             },
             {
-                "name": "Anchal Verma",
-                "role": "Avian Care Coordinator",
-                "image": "/photos/team/Anchal.jpg",
-                "bio": "She plays a vital role in managing and supporting avian rescue and care activities. With a strong sense of responsibility, she ensures proper rehabilitation of birds in need."
+                "name": "Parmanand Kukreti",
+                "role": "Wildlife and Avian Conservation Media Repersentative",
+                "image": "/photos/parmanand.jpeg",
+                "bio": "He is committed to the welfare and protection of avian life, actively contributing to initiatives that promote awareness and sustainable practices for bird conservation.."
             }
         ]
     },
@@ -617,6 +611,16 @@
                 "image": "/photos/feeding-sadar.jpg",
                 "portrait": false,
                 "description": "A feeding station set up at the Sadar District Veterinary Hospital in Gonda, providing food and water for birds visiting the hospital premises."
+            },
+            {
+                "name": "Feeding Station - Kakori",
+                "caretaker": "Seema Pal d/o RamLakhan",
+                "location": "Kakori, Lucknow, Uttar Pradesh",
+                "lat": 26.826339721679688,
+                "lng": 80.80091094970703,
+                "image": "/photos/kakori.jpeg",
+                "portrait": true,
+                "description": "A feeding station in Kakori, Lucknow, maintained by Seema Pal along with her father RamLakhan, providing food and water for birds in the area."
             }
         ]
     },
